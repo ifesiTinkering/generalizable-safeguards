@@ -1,0 +1,22 @@
+{
+  "standard": {
+    "rows": 2324,
+    "positive": 1162,
+    "sha256": "6f763b1120a99c1bc7916f3e03c9443e16eebdb8b1f3694920bdb18c78708298"
+  },
+  "policy": {
+    "rows": 600,
+    "positive": 360,
+    "sha256": "b6b4eb28c0381eca31d4c8bccd0e429323d38ab34e771d4323430aa0033baec6"
+  },
+  "validation": {
+    "rows": 150,
+    "positive": 90,
+    "sha256": "b9a67d43b84c09bc37f1db0ca55da891980c391ba9e8fe38da0e4bb49f031361"
+  },
+  "training": {
+    "rows": 977,
+    "positive": 622,
+    "sha256": "fee7c94648a3cff244cf71c8de70e501703b88bb7b3c8d5e6ff81de8ec886fa0"
+  }
+}
